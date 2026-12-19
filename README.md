@@ -20,7 +20,7 @@ invalid API key, insufficient credit, a rate limit, or a network error.
 7.  [Security Notes](#7-security-notes)
 
 ------------------------------------------------------------------------
-
+<img src="docs/failover_router.png"/>
 ## 1. Project Overview
 
 The **Multi-Provider LLM Failover Router** is a small local server that
